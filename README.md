@@ -21,3 +21,17 @@ Respuesta esperada:
 ```text
 Hello World
 ```
+
+## Docker
+
+Construir la imagen:
+
+```bash
+docker build -t helloworld .
+```
+
+Ejecutar el contenedor:
+
+```bash
+docker run -d --name helloworld --restart unless-stopped -p 8080:8080 helloworld
+```
